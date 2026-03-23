@@ -12,7 +12,7 @@
 ---
 
 ## 🌐 Live Demo
-🔗 [smart-expense-analyzer.streamlit.app](https://smart-expense-analyzer.streamlit.app)
+🔗 [smart-expense-analyzer.streamlit.app](https://smart-expense-analyzer-odbtry2jnvxlig5vtxbkhc.streamlit.app/)
 
 ---
 
@@ -20,7 +20,10 @@
 
 | Dashboard | Charts | AI Chat |
 |-----------|--------|---------|
-| ![Dashboard](assets/dashboard.png) | ![Charts](assets/charts.png) | ![Chat](assets/chat.png) |
+| ![App](assets/Screenshot 2026-03-23 103549.png) | ![Charts](assets/Screenshot 2026-03-23 103603.png) | ![overview](assets/Screenshot 2026-03-23 103702.png) | ![overview](assets/Screenshot 2026-03-23 103715.png) |
+![overview](assets/Screenshot 2026-03-23 103725.png) | ![overview](assets/Screenshot 2026-03-23 103733.png) | 
+![overview](assets/Screenshot 2026-03-23 103742.png) | ![Alerts](assets/Screenshot 2026-03-23 104248.png) | 
+![Prediction](assets/Screenshot 2026-03-23 104304.png) |  ![Chats](assets/Screenshot 2026-03-23 104554.png)
 
 ---
 
@@ -229,5 +232,5 @@ MIT License — feel free to use and modify.
 ## 🙋 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
+- GitHub: [AayushiJaiswal](https://github.com/AayushiJaiswal)
+- LinkedIn: [linkedin.com/in/yourprofile](https://www.linkedin.com/in/aayushi-jaiswal-14480825b/)
