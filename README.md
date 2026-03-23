@@ -18,12 +18,27 @@
 
 ## 📸 Screenshots
 
-| Dashboard | Charts | AI Chat |
-|-----------|--------|---------|
-| ![App](dashboard.png) | ![Charts](charts.png) | ![overview](overview.png) | ![overview](monthly.png) |
-![overview](category.png) | ![overview](insights.png) | 
-![overview](rawdata.png) | ![Alerts](alerts.png) | 
-![Prediction](predictions.png) |  ![Chats](aichat.png)
+## 📸 Screenshots
+
+![Dashboard](assets/dashboard.png)
+
+![Charts](assets/charts.png)
+
+![Overview](assets/overview.png)
+
+![Monthly](assets/monthly.png)
+
+![Category](assets/category.png)
+
+![Insights](assets/insights.png)
+
+![Alerts](assets/alerts.png)
+
+![Predictions](assets/predictions.png)
+
+![Raw Data](assets/rawdata.png)
+
+![AI Chat](assets/aichat.png)
 
 ---
 
