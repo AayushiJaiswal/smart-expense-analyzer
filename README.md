@@ -20,10 +20,10 @@
 
 | Dashboard | Charts | AI Chat |
 |-----------|--------|---------|
-| ![App](assets/Screenshot 2026-03-23 103549.png) | ![Charts](assets/Screenshot 2026-03-23 103603.png) | ![overview](assets/Screenshot 2026-03-23 103702.png) | ![overview](assets/Screenshot 2026-03-23 103715.png) |
-![overview](assets/Screenshot 2026-03-23 103725.png) | ![overview](assets/Screenshot 2026-03-23 103733.png) | 
-![overview](assets/Screenshot 2026-03-23 103742.png) | ![Alerts](assets/Screenshot 2026-03-23 104248.png) | 
-![Prediction](assets/Screenshot 2026-03-23 104304.png) |  ![Chats](assets/Screenshot 2026-03-23 104554.png)
+| ![App](dashboard.png) | ![Charts](charts.png) | ![overview](overview.png) | ![overview](monthly.png) |
+![overview](category.png) | ![overview](insights.png) | 
+![overview](rawdata.png) | ![Alerts](alerts.png) | 
+![Prediction](predictions.png) |  ![Chats](aichat.png)
 
 ---
 
